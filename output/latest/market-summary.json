@@ -1,7 +1,7 @@
 {
   "title": "전일 시장 요약",
-  "report_date": "2026-11-30",
-  "generated_at": "2026-11-30T18:52:06+09:00",
+  "report_date": "2026-12-02",
+  "generated_at": "2026-12-02T02:23:51+09:00",
   "timezone": "Asia/Seoul",
   "snapshots": [
     {
@@ -39,11 +39,11 @@
       "decimals": 2,
       "unit": "",
       "status": "ok",
-      "value": 50774.94140625,
-      "previous_value": 50182.94921875,
-      "change_percent": 1.1796679882632555,
-      "price_date": "2026-11-27",
-      "previous_date": "2026-11-25",
+      "value": 50932.96875,
+      "previous_value": 50823.73046875,
+      "change_percent": 0.2149355827336663,
+      "price_date": "2026-12-01",
+      "previous_date": "2026-11-30",
       "error": null
     },
     {
@@ -53,11 +53,11 @@
       "decimals": 2,
       "unit": "",
       "status": "ok",
-      "value": 24129.5,
-      "previous_value": 23585.80078125,
-      "change_percent": 2.305197198062592,
-      "price_date": "2026-11-27",
-      "previous_date": "2026-11-25",
+      "value": 24713.580078125,
+      "previous_value": 24479.2109375,
+      "change_percent": 0.9574211408341027,
+      "price_date": "2026-12-01",
+      "previous_date": "2026-11-30",
       "error": null
     },
     {
@@ -67,9 +67,9 @@
       "decimals": 2,
       "unit": "",
       "status": "ok",
-      "value": 3674.4921875,
+      "value": 3674.491943359375,
       "previous_value": 3606.487060546875,
-      "change_percent": 1.8856334657918694,
+      "change_percent": 1.8856266963061863,
       "price_date": "2026-11-30",
       "previous_date": "2026-11-27",
       "error": null
@@ -95,11 +95,11 @@
       "decimals": 2,
       "unit": "",
       "status": "ok",
-      "value": 1343.530029296875,
-      "previous_value": 1342.969970703125,
-      "change_percent": 0.041702987108260814,
-      "price_date": "2026-11-27",
-      "previous_date": "2026-11-26",
+      "value": 1327.280029296875,
+      "previous_value": 1331.469970703125,
+      "change_percent": -0.314685385209057,
+      "price_date": "2026-12-01",
+      "previous_date": "2026-11-30",
       "error": null
     },
     {
@@ -109,11 +109,11 @@
       "decimals": 4,
       "unit": "",
       "status": "ok",
-      "value": 6.664000034332275,
+      "value": 6.651899814605713,
       "previous_value": 6.664000034332275,
-      "change_percent": 0.0,
-      "price_date": "2026-11-27",
-      "previous_date": "2026-11-26",
+      "change_percent": -0.1815759253334881,
+      "price_date": "2026-12-01",
+      "previous_date": "2026-11-30",
       "error": null
     },
     {
@@ -123,11 +123,11 @@
       "decimals": 2,
       "unit": "USD/트로이온스",
       "status": "ok",
-      "value": 3682.0,
-      "previous_value": 3639.60009765625,
-      "change_percent": 1.1649604683507286,
-      "price_date": "2026-11-30",
-      "previous_date": "2026-11-27",
+      "value": 3635.89990234375,
+      "previous_value": 3665.800048828125,
+      "change_percent": -0.8156513199331084,
+      "price_date": "2026-12-01",
+      "previous_date": "2026-11-30",
       "error": null
     },
     {
@@ -137,11 +137,11 @@
       "decimals": 2,
       "unit": "USD/트로이온스",
       "status": "ok",
-      "value": 44.11000061035156,
-      "previous_value": 43.16699981689453,
-      "change_percent": 2.1845409629046353,
-      "price_date": "2026-11-30",
-      "previous_date": "2026-11-27",
+      "value": 43.42499923706055,
+      "previous_value": 42.917999267578125,
+      "change_percent": 1.1813224710720105,
+      "price_date": "2026-12-01",
+      "previous_date": "2026-11-30",
       "error": null
     },
     {
@@ -151,11 +151,11 @@
       "decimals": 2,
       "unit": "USD/배럴",
       "status": "ok",
-      "value": 84.38999938964844,
-      "previous_value": 83.08000183105469,
-      "change_percent": 1.5767904787215459,
-      "price_date": "2026-11-30",
-      "previous_date": "2026-11-27",
+      "value": 85.94000244140625,
+      "previous_value": 82.4000015258789,
+      "change_percent": 4.296117536375954,
+      "price_date": "2026-12-01",
+      "previous_date": "2026-11-30",
       "error": null
     }
   ]
