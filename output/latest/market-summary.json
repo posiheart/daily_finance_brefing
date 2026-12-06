@@ -1,7 +1,7 @@
 {
   "title": "전일 시장 요약",
-  "report_date": "2026-12-05",
-  "generated_at": "2026-12-05T18:03:24+09:00",
+  "report_date": "2026-12-06",
+  "generated_at": "2026-12-06T17:51:56+09:00",
   "timezone": "Asia/Seoul",
   "snapshots": [
     {
@@ -98,7 +98,7 @@
       "value": 1322.699951171875,
       "previous_value": 1316.3900146484375,
       "change_percent": 0.4793364013113255,
-      "price_date": "2026-12-05",
+      "price_date": "2026-12-06",
       "previous_date": "2026-12-04",
       "error": null
     },
@@ -112,7 +112,7 @@
       "value": 6.669300079345703,
       "previous_value": 6.659999847412109,
       "change_percent": 0.13964312532541712,
-      "price_date": "2026-12-05",
+      "price_date": "2026-12-06",
       "previous_date": "2026-12-04",
       "error": null
     },
