@@ -1,7 +1,7 @@
 {
   "title": "전일 시장 요약",
-  "report_date": "2026-12-09",
-  "generated_at": "2026-12-09T21:46:07+09:00",
+  "report_date": "2026-12-11",
+  "generated_at": "2026-12-11T00:22:54+09:00",
   "timezone": "Asia/Seoul",
   "snapshots": [
     {
@@ -39,11 +39,11 @@
       "decimals": 2,
       "unit": "",
       "status": "ok",
-      "value": 50738.80078125,
-      "previous_value": 50420.609375,
-      "change_percent": 0.6310740988540564,
-      "price_date": "2026-12-08",
-      "previous_date": "2026-12-07",
+      "value": 49896.8984375,
+      "previous_value": 50735.171875,
+      "change_percent": -1.6522530751749809,
+      "price_date": "2026-12-10",
+      "previous_date": "2026-12-09",
       "error": null
     },
     {
@@ -53,11 +53,11 @@
       "decimals": 2,
       "unit": "",
       "status": "ok",
-      "value": 24026.109375,
-      "previous_value": 23826.0390625,
-      "change_percent": 0.8397128535514442,
-      "price_date": "2026-12-08",
-      "previous_date": "2026-12-07",
+      "value": 23851.958984375,
+      "previous_value": 24063.380859375,
+      "change_percent": -0.8786042004468864,
+      "price_date": "2026-12-10",
+      "previous_date": "2026-12-09",
       "error": null
     },
     {
@@ -67,11 +67,11 @@
       "decimals": 2,
       "unit": "",
       "status": "ok",
-      "value": 3635.0712890625,
-      "previous_value": 3639.594970703125,
-      "change_percent": -0.12429079820799327,
-      "price_date": "2026-12-09",
-      "previous_date": "2026-12-08",
+      "value": 3652.707763671875,
+      "previous_value": 3635.071044921875,
+      "change_percent": 0.48518222978441994,
+      "price_date": "2026-12-10",
+      "previous_date": "2026-12-09",
       "error": null
     },
     {
@@ -95,11 +95,11 @@
       "decimals": 2,
       "unit": "",
       "status": "ok",
-      "value": 1320.0799560546875,
-      "previous_value": 1311.7099609375,
-      "change_percent": 0.6380980069104147,
-      "price_date": "2026-12-09",
-      "previous_date": "2026-12-08",
+      "value": 1325.510009765625,
+      "previous_value": 1317.260009765625,
+      "change_percent": 0.6263000424242771,
+      "price_date": "2026-12-10",
+      "previous_date": "2026-12-09",
       "error": null
     },
     {
@@ -109,11 +109,11 @@
       "decimals": 4,
       "unit": "",
       "status": "ok",
-      "value": 6.673600196838379,
-      "previous_value": 6.666100025177002,
-      "change_percent": 0.11251213802747628,
-      "price_date": "2026-12-09",
-      "previous_date": "2026-12-08",
+      "value": 6.677700042724609,
+      "previous_value": 6.674300193786621,
+      "change_percent": 0.050939406968142364,
+      "price_date": "2026-12-10",
+      "previous_date": "2026-12-09",
       "error": null
     },
     {
@@ -123,11 +123,11 @@
       "decimals": 2,
       "unit": "USD/트로이온스",
       "status": "ok",
-      "value": 3799.89990234375,
-      "previous_value": 3797.10009765625,
-      "change_percent": 0.0737353405360075,
-      "price_date": "2026-12-09",
-      "previous_date": "2026-12-08",
+      "value": 3785.5,
+      "previous_value": 3801.800048828125,
+      "change_percent": -0.4287455578614541,
+      "price_date": "2026-12-10",
+      "previous_date": "2026-12-09",
       "error": null
     },
     {
@@ -137,11 +137,11 @@
       "decimals": 2,
       "unit": "USD/트로이온스",
       "status": "ok",
-      "value": 45.345001220703125,
-      "previous_value": 44.92399978637695,
-      "change_percent": 0.9371414752206375,
-      "price_date": "2026-12-09",
-      "previous_date": "2026-12-08",
+      "value": 44.98500061035156,
+      "previous_value": 45.46699905395508,
+      "change_percent": -1.0601061289123859,
+      "price_date": "2026-12-10",
+      "previous_date": "2026-12-09",
       "error": null
     },
     {
@@ -151,11 +151,11 @@
       "decimals": 2,
       "unit": "USD/배럴",
       "status": "ok",
-      "value": 82.3499984741211,
-      "previous_value": 82.29000091552734,
-      "change_percent": 0.07290990147799103,
-      "price_date": "2026-12-09",
-      "previous_date": "2026-12-08",
+      "value": 82.44999694824219,
+      "previous_value": 82.01000213623047,
+      "change_percent": 0.5365135965742507,
+      "price_date": "2026-12-10",
+      "previous_date": "2026-12-09",
       "error": null
     }
   ]
