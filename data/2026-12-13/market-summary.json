@@ -1,7 +1,7 @@
 {
   "title": "전일 시장 요약",
   "report_date": "2026-12-13",
-  "generated_at": "2026-12-13T00:35:58+09:00",
+  "generated_at": "2026-12-13T23:26:32+09:00",
   "timezone": "Asia/Seoul",
   "snapshots": [
     {
@@ -98,7 +98,7 @@
       "value": 1323.699951171875,
       "previous_value": 1325.9100341796875,
       "change_percent": -0.16668423579582203,
-      "price_date": "2026-12-12",
+      "price_date": "2026-12-13",
       "previous_date": "2026-12-11",
       "error": null
     },
@@ -112,7 +112,7 @@
       "value": 6.676199913024902,
       "previous_value": 6.678100109100342,
       "change_percent": -0.028454141812728206,
-      "price_date": "2026-12-12",
+      "price_date": "2026-12-13",
       "previous_date": "2026-12-11",
       "error": null
     },
@@ -137,9 +137,9 @@
       "decimals": 2,
       "unit": "USD/트로이온스",
       "status": "ok",
-      "value": 43.29199981689453,
+      "value": 43.68199920654297,
       "previous_value": 43.90299987792969,
-      "change_percent": -1.3917045822244845,
+      "change_percent": -0.503383987429562,
       "price_date": "2026-12-11",
       "previous_date": "2026-12-10",
       "error": null
