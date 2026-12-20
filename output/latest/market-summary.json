@@ -1,7 +1,7 @@
 {
   "title": "전일 시장 요약",
-  "report_date": "2026-12-19",
-  "generated_at": "2026-12-19T15:12:02+09:00",
+  "report_date": "2026-12-20",
+  "generated_at": "2026-12-20T15:18:49+09:00",
   "timezone": "Asia/Seoul",
   "snapshots": [
     {
@@ -98,7 +98,7 @@
       "value": 1347.0,
       "previous_value": 1338.800048828125,
       "change_percent": 0.6124851264423414,
-      "price_date": "2026-12-19",
+      "price_date": "2026-12-20",
       "previous_date": "2026-12-18",
       "error": null
     },
@@ -112,7 +112,7 @@
       "value": 6.703400135040283,
       "previous_value": 6.7052001953125,
       "change_percent": -0.026845734948754973,
-      "price_date": "2026-12-19",
+      "price_date": "2026-12-20",
       "previous_date": "2026-12-18",
       "error": null
     },
@@ -137,9 +137,9 @@
       "decimals": 2,
       "unit": "USD/트로이온스",
       "status": "ok",
-      "value": 42.74599838256836,
+      "value": 43.138999938964844,
       "previous_value": 43.321998596191406,
-      "change_percent": -1.3295790413364816,
+      "change_percent": -0.42241508507562253,
       "price_date": "2026-12-18",
       "previous_date": "2026-12-17",
       "error": null
@@ -151,9 +151,9 @@
       "decimals": 2,
       "unit": "USD/배럴",
       "status": "ok",
-      "value": 81.25,
+      "value": 80.69000244140625,
       "previous_value": 81.51000213623047,
-      "change_percent": -0.3189818788078558,
+      "change_percent": -1.006011131558704,
       "price_date": "2026-12-18",
       "previous_date": "2026-12-17",
       "error": null
