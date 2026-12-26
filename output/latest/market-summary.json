@@ -1,7 +1,7 @@
 {
   "title": "전일 시장 요약",
-  "report_date": "2026-12-25",
-  "generated_at": "2026-12-25T16:40:06+09:00",
+  "report_date": "2026-12-26",
+  "generated_at": "2026-12-26T16:16:54+09:00",
   "timezone": "Asia/Seoul",
   "snapshots": [
     {
@@ -67,9 +67,9 @@
       "decimals": 2,
       "unit": "",
       "status": "ok",
-      "value": 3557.736572265625,
+      "value": 3557.737060546875,
       "previous_value": 3583.72412109375,
-      "change_percent": -0.7251548375379335,
+      "change_percent": -0.725141212570346,
       "price_date": "2026-12-25",
       "previous_date": "2026-12-24",
       "error": null
@@ -95,10 +95,10 @@
       "decimals": 2,
       "unit": "",
       "status": "ok",
-      "value": 1338.010009765625,
+      "value": 1332.780029296875,
       "previous_value": 1336.25,
-      "change_percent": 0.131712611085133,
-      "price_date": "2026-12-25",
+      "change_percent": -0.2596797532740891,
+      "price_date": "2026-12-26",
       "previous_date": "2026-12-24",
       "error": null
     },
@@ -109,10 +109,10 @@
       "decimals": 4,
       "unit": "",
       "status": "ok",
-      "value": 6.682600021362305,
+      "value": 6.680300235748291,
       "previous_value": 6.7052001953125,
-      "change_percent": -0.33705442480292946,
-      "price_date": "2026-12-25",
+      "change_percent": -0.371352962460636,
+      "price_date": "2026-12-26",
       "previous_date": "2026-12-24",
       "error": null
     },
